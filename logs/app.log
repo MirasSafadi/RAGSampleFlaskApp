@@ -1,0 +1,47 @@
+2026-03-27 16:56:59,970  INFO      rag_app  health_check:37  Health-check endpoint called
+2026-03-27 16:56:59,970  DEBUG     rag_app  health_check:43  Health-check response: {'status': 'ok', 'message': 'RAG Sample Flask App is running', 'timestamp': '2026-03-27T16:56:59.970940Z'}
+2026-03-27 16:56:59,971  INFO      rag_app  get_items:62  GET /api/items called
+2026-03-27 16:56:59,971  INFO      rag_app  get_items:70  Returning all 5 items
+2026-03-27 16:56:59,972  INFO      rag_app  get_items:62  GET /api/items called
+2026-03-27 16:56:59,972  DEBUG     rag_app  get_items:65  Filtering items by category: AI
+2026-03-27 16:56:59,972  INFO      rag_app  get_items:67  Returning 2 item(s) for category 'AI'
+2026-03-27 16:56:59,973  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:56:59,973  DEBUG     rag_app  query:91  Received query: 'RAG vector databases'
+2026-03-27 16:56:59,973  DEBUG     rag_app  query:99  Retrieved 2 document(s) for query
+2026-03-27 16:56:59,973  INFO      rag_app  query:110  Query processed successfully. Retrieved docs: 2
+2026-03-27 16:56:59,973  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:56:59,974  DEBUG     rag_app  query:91  Received query: 'nonexistent topic'
+2026-03-27 16:56:59,974  DEBUG     rag_app  query:99  Retrieved 0 document(s) for query
+2026-03-27 16:56:59,974  INFO      rag_app  query:110  Query processed successfully. Retrieved docs: 0
+2026-03-27 16:56:59,974  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:56:59,974  WARNING   rag_app  query:87  Request body is missing or does not contain 'query' field
+2026-03-27 16:57:42,516  INFO      rag_app  health_check:37  Health-check endpoint called
+2026-03-27 16:57:42,516  DEBUG     rag_app  health_check:43  Health-check response: {'status': 'ok', 'message': 'RAG Sample Flask App is running', 'timestamp': '2026-03-27T16:57:42.516240+00:00'}
+2026-03-27 16:57:42,517  INFO      rag_app  get_items:62  GET /api/items called
+2026-03-27 16:57:42,517  INFO      rag_app  get_items:70  Returning all 5 items
+2026-03-27 16:57:42,517  INFO      rag_app  get_items:62  GET /api/items called
+2026-03-27 16:57:42,517  DEBUG     rag_app  get_items:65  Filtering items by category: AI
+2026-03-27 16:57:42,517  INFO      rag_app  get_items:67  Returning 2 item(s) for category 'AI'
+2026-03-27 16:57:42,518  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:57:42,518  DEBUG     rag_app  query:91  Received query: 'RAG vector databases'
+2026-03-27 16:57:42,518  DEBUG     rag_app  query:99  Retrieved 2 document(s) for query
+2026-03-27 16:57:42,518  INFO      rag_app  query:110  Query processed successfully. Retrieved docs: 2
+2026-03-27 16:57:42,518  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:57:42,519  WARNING   rag_app  query:87  Request body is missing or does not contain 'query' field
+2026-03-27 16:58:18,984  INFO      rag_app  health_check:37  Health-check endpoint called
+2026-03-27 16:58:18,985  DEBUG     rag_app  health_check:43  Health-check response: {'status': 'ok', 'message': 'RAG Sample Flask App is running', 'timestamp': '2026-03-27T16:58:18.985018+00:00'}
+2026-03-27 16:58:18,985  INFO      rag_app  get_items:62  GET /api/items called
+2026-03-27 16:58:18,985  INFO      rag_app  get_items:70  Returning all 5 items
+2026-03-27 16:58:18,986  INFO      rag_app  get_items:62  GET /api/items called
+2026-03-27 16:58:18,986  DEBUG     rag_app  get_items:65  Filtering items by category: AI
+2026-03-27 16:58:18,986  INFO      rag_app  get_items:67  Returning 2 item(s) for category 'AI'
+2026-03-27 16:58:18,986  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:58:18,986  DEBUG     rag_app  query:91  Received query: 'RAG vector databases'
+2026-03-27 16:58:18,986  DEBUG     rag_app  query:99  Retrieved 2 document(s) for query
+2026-03-27 16:58:18,986  INFO      rag_app  query:110  Query processed successfully. Retrieved docs: 2
+2026-03-27 16:58:18,987  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:58:18,987  DEBUG     rag_app  query:91  Received query: 'nonexistent topic'
+2026-03-27 16:58:18,987  DEBUG     rag_app  query:99  Retrieved 0 document(s) for query
+2026-03-27 16:58:18,987  INFO      rag_app  query:110  Query processed successfully. Retrieved docs: 0
+2026-03-27 16:58:18,987  INFO      rag_app  query:83  POST /api/query called
+2026-03-27 16:58:18,987  WARNING   rag_app  query:87  Request body is missing or does not contain 'query' field
